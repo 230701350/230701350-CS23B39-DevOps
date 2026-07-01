@@ -1,0 +1,171 @@
+GIT
+
+• Git is a distributed version control system.
+• It helps track changes in source code and files.
+• It allows multiple developers to work on the same project.
+• It stores project history through commits.
+• It supports branching and merging.
+• It works offline with a local repository.
+• It helps manage different versions of a project.
+
+Features of Git:
+• Version control
+• Distributed architecture
+• Fast performance
+• Branching and merging
+• Data integrity
+• Easy collaboration
+• Rollback to previous versions
+
+--------------------------------------------------
+
+GITHUB
+
+• GitHub is a cloud-based platform for hosting Git repositories.
+• It allows developers to collaborate on projects.
+• It stores repositories online.
+• It supports pull requests for code review.
+• It provides issue tracking and project management.
+• It offers GitHub Actions for CI/CD.
+• It provides access control and repository security.
+
+Features of GitHub:
+• Remote repository hosting
+• Pull Requests
+• Issues
+• GitHub Actions
+• Wikis
+• Forking repositories
+• Team collaboration
+
+--------------------------------------------------
+
+DIFFERENCE BETWEEN GIT AND GITHUB
+
+Git:
+• Version control system
+• Installed locally
+• Tracks file changes
+• Works offline
+• Created by Linus Torvalds
+
+GitHub:
+• Cloud hosting platform
+• Runs online
+• Hosts Git repositories
+• Requires internet for remote operations
+• Owned by Microsoft
+
+--------------------------------------------------
+
+COMMON GIT COMMANDS
+
+git init
+Purpose: Initialize a new Git repository.
+
+git clone <repository-url>
+Purpose: Copy a remote repository to your computer.
+
+git status
+Purpose: Display the current status of the repository.
+
+git add <file>
+Purpose: Stage a specific file.
+
+git add .
+Purpose: Stage all changed files.
+
+git commit -m "message"
+Purpose: Save staged changes with a commit message.
+
+git log
+Purpose: Show commit history.
+
+git diff
+Purpose: Display differences between files or commits.
+
+git branch
+Purpose: List all branches.
+
+git branch <branch-name>
+Purpose: Create a new branch.
+
+git checkout <branch-name>
+Purpose: Switch to another branch.
+
+git checkout -b <branch-name>
+Purpose: Create and switch to a new branch.
+
+git switch <branch-name>
+Purpose: Switch to an existing branch.
+
+git merge <branch-name>
+Purpose: Merge a branch into the current branch.
+
+git remote -v
+Purpose: Show configured remote repositories.
+
+git remote add origin <repository-url>
+Purpose: Add a remote repository.
+
+git push origin <branch-name>
+Purpose: Upload local commits to GitHub.
+
+git pull origin <branch-name>
+Purpose: Download and merge changes from GitHub.
+
+git fetch
+Purpose: Download changes without merging.
+
+git reset --hard <commit-id>
+Purpose: Reset the repository to a previous commit.
+
+git revert <commit-id>
+Purpose: Undo a commit by creating a new commit.
+
+git rm <file>
+Purpose: Remove a file from the repository.
+
+git mv <old-file> <new-file>
+Purpose: Rename or move a file.
+
+git stash
+Purpose: Temporarily save uncommitted changes.
+
+git stash pop
+Purpose: Restore stashed changes.
+
+git tag <tag-name>
+Purpose: Create a tag for a release.
+
+git config --global user.name "Your Name"
+Purpose: Set the Git username.
+
+git config --global user.email "your-email@example.com"
+Purpose: Set the Git email address.
+
+--------------------------------------------------
+
+BASIC GIT WORKFLOW
+
+1. Install Git.
+2. Create or clone a repository.
+3. Make changes to project files.
+4. Stage changes using git add.
+5. Commit changes using git commit.
+6. Push changes to GitHub using git push.
+7. Pull the latest updates using git pull.
+8. Repeat the process during development.
+
+--------------------------------------------------
+
+ADVANTAGES OF GIT AND GITHUB
+
+• Tracks project history.
+• Enables team collaboration.
+• Simplifies code management.
+• Supports branching and merging.
+• Provides backup through remote repositories.
+• Makes code review easier using Pull Requests.
+• Integrates with CI/CD tools.
+• Widely used in software development and open-source projects.
